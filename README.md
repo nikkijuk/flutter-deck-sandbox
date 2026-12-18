@@ -32,6 +32,8 @@ my_project
 
 ## Workspace
 
+Pub workspaces is descibed at https://dart.dev/tools/pub/workspaces
+
 ### Create empty directories
 
 ```bash
@@ -61,7 +63,6 @@ dev_dependencies:
 Add documentation here
 ```
 
-
 ## Presentation
 
 ### Create empty project
@@ -85,6 +86,16 @@ But can contain code, images, etc..
 ```
 
 see example from: https://flutterdeck.dev/ai/authoring-from-markdown/
+
+### Generate slides using claude code
+
+generate slides from markdown source
+
+```
+claude set up slides using flutter-deck-author
+```
+
+Using skill https://github.com/mkobuolys/flutter_deck/blob/main/skills/flutter-deck-author/SKILL.md
 
 ## Install skills
 
