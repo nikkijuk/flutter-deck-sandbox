@@ -1,0 +1,15 @@
+name: deck
+description: Building Better Decks, a flutter_deck presentation.
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_deck: ^0.9.0
+
+flutter:
+  uses-material-design: true

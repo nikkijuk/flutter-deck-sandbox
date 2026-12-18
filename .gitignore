@@ -1,0 +1,47 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+.vscode/
+
+# Flutter/Dart/Pub related
+# The workspace has a single pubspec.lock at the root. It is committed so example and widgetbook builds are reproducible.
+**/doc/api/
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+
+# GitLab CI Folders
+coverage/
+/lint/
+/outdated_packages/
+
+# Decrypted credentials and signing files (commit their .enc counterparts)
+/fastlane/Fastlane_AuthKey.json
+/fastlane/idp-login-bd9ff-49d0e97df252.json
+/example/android/key.properties
+/example/android/shared-signing.jks
+**/google-services.json
+
+# Local tooling
+**/devtools_options.yaml
+
+# FVM version cache (.fvmrc remains versioned)
+.fvm/

@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "flutter-deck-author": {
+      "commit": "0f211c45dceb6d6463d677d17308faf27ff550f0",
+      "computedHash": "ceff63e948b1dbc9b950572ac8fbb1a9583fb359289836489f5c4e38a323b0f3",
+      "skillPath": "skills/flutter-deck-author/SKILL.md",
+      "source": "mkobuolys/flutter_deck",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
