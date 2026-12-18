@@ -1,3 +1,4 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_deck/flutter_deck.dart';
 
@@ -11,7 +12,15 @@ class DeckApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return FlutterDeckApp(
-      configuration: const FlutterDeckConfiguration(),
+      lightTheme: FlutterDeckThemeData.light(),
+      darkTheme: FlutterDeckThemeData.dark(),
+      themeMode: ThemeMode.system,
+      speakerInfo: const FlutterDeckSpeakerInfo(
+        name: 'Niklas & Jukka',
+        description: 'Flutter enthusiasts',
+        imagePath: 'assets/generalist_programmer.png',
+        socialHandle: '',
+      ),
       slides: const [
         BuildingBetterDecksSlide(),
         WhySlidesAsCodeSlide(),
