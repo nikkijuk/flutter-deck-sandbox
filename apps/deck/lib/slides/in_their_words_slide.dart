@@ -6,6 +6,7 @@ class InTheirWordsSlide extends FlutterDeckSlideWidget {
     : super(
         configuration: const FlutterDeckSlideConfiguration(
           route: '/in-their-words',
+          title: 'In their words',
         ),
       );
 

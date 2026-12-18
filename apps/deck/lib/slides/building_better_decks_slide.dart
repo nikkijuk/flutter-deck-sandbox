@@ -6,6 +6,7 @@ class BuildingBetterDecksSlide extends FlutterDeckSlideWidget {
     : super(
         configuration: const FlutterDeckSlideConfiguration(
           route: '/building-better-decks',
+          title: 'Building Better Decks',
         ),
       );
 

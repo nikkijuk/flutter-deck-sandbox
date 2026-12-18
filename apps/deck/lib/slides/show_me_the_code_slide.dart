@@ -6,6 +6,7 @@ class ShowMeTheCodeSlide extends FlutterDeckSlideWidget {
     : super(
         configuration: const FlutterDeckSlideConfiguration(
           route: '/show-me-the-code',
+          title: 'Show me the code',
           header: FlutterDeckHeaderConfiguration(title: 'Show me the code'),
         ),
       );

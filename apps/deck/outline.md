@@ -33,6 +33,6 @@ FlutterDeckApp(
 
 ## Thanks!
 
-<!-- slide: title -->
+<!-- slide: split -->
 
-Questions?
+![Jukka & Niklas](assets/generalist_programmer.png) Questions?

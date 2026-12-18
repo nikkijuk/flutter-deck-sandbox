@@ -6,14 +6,31 @@ class ThanksSlide extends FlutterDeckSlideWidget {
     : super(
         configuration: const FlutterDeckSlideConfiguration(
           route: '/thanks',
+          title: 'Thanks!',
+          preloadImages: {'assets/generalist_programmer.png'},
         ),
       );
 
   @override
   FlutterDeckSlide build(BuildContext context) {
-    return FlutterDeckSlide.title(
-      title: 'Thanks!',
-      subtitle: 'Questions?',
+    return FlutterDeckSlide.split(
+      leftBuilder: (context) => Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text('Thanks!', style: FlutterDeckTheme.of(context).textTheme.title),
+          Text(
+            'Questions?',
+            style: FlutterDeckTheme.of(context).textTheme.subtitle,
+          ),
+        ],
+      ),
+      rightBuilder: (context) => Center(
+        child: Image.asset(
+          'assets/generalist_programmer.png',
+          semanticLabel: 'Jukka & Niklas',
+        ),
+      ),
     );
   }
 }

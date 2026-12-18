@@ -6,6 +6,7 @@ class WhySlidesAsCodeSlide extends FlutterDeckSlideWidget {
     : super(
         configuration: const FlutterDeckSlideConfiguration(
           route: '/why-slides-as-code',
+          title: 'Why slides as code?',
           header: FlutterDeckHeaderConfiguration(title: 'Why slides as code?'),
           steps: 3,
         ),
