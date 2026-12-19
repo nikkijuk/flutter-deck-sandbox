@@ -87,12 +87,19 @@ But can contain code, images, etc..
 
 see example from: https://flutterdeck.dev/ai/authoring-from-markdown/
 
-### Generate slides using claude code
+### Generate and update slides using claude code
 
-generate slides from markdown source
+Generate slides from markdown source. 
+Skill flutter-deck-author creates empty scaffold for app if it does not yet exist.
 
 ```
 claude set up slides using flutter-deck-author
+```
+
+Update existing slides. This is simple way to make changes after initial generation.
+
+```
+claude "update slides using flutter-deck-author"
 ```
 
 Using skill https://github.com/mkobuolys/flutter_deck/blob/main/skills/flutter-deck-author/SKILL.md

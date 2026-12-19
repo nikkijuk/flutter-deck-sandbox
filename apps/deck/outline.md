@@ -51,7 +51,7 @@ Examples: Products listing feature, Products repository, Credit rating service, 
 
 <!-- slide: split -->
 
-![bb level 2](assets/bb_level_2.png)
+![bb level 3](assets/bb_level_3.png)
 
 Level 3 describes the components interfaces, implementation logic, models and data structures.
 In real world level 3 is hardly ever used, except for risky and complex parts of system. 
