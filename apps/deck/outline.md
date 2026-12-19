@@ -37,6 +37,8 @@ Level 1 describes the system's main components and general structure of system.
 Subsystems are described and can be broken down to components in lower levels.
 Examples: Administrative app, eCommerce app, Product catalog backend, Shipping batch processing, etc.
 
+Level 1 subsystems A and B are refined in level 3.
+
 ## Arc42: Building block view: Level 2
 
 <!-- slide: split -->
@@ -46,6 +48,8 @@ Examples: Administrative app, eCommerce app, Product catalog backend, Shipping b
 Level 2 describes the subsystems components internal structure and behavior.
 Components and connections define possible interactions of modules.
 Examples: Products listing feature, Products repository, Credit rating service, etc.
+
+Level 2 modules A1, A2, A3 and B1, B2 are refined in level 3 if required.
 
 ## Arc42: Building block view: Level 3
 
@@ -57,7 +61,8 @@ Level 3 describes the components interfaces, implementation logic, models and da
 In real world level 3 is hardly ever used, except for risky and complex parts of system. 
 AI and spec driven development might require defining level 3 to limit architecture drift.
 
-Example: Internal implementation of lakos
+Example: Internal implementation of Lakos. 
+Lakos is generator, which creates static structure descriptions from import definitions. 
 https://pub.dev/packages/lakos
 
 ## Why slides as code?

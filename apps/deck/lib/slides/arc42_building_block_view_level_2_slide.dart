@@ -34,6 +34,10 @@ class Arc42BuildingBlockViewLevel2Slide extends FlutterDeckSlideWidget {
             'Examples: Products listing feature, Products repository, Credit rating service, etc.',
             style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
           ),
+          Text(
+            'Level 2 modules A1, A2, A3 and B1, B2 are refined in level 3 if required.',
+            style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
+          ),
         ],
       ),
       rightBuilder: (context) => Center(

@@ -34,6 +34,10 @@ class Arc42BuildingBlockViewLevel1Slide extends FlutterDeckSlideWidget {
             'Examples: Administrative app, eCommerce app, Product catalog backend, Shipping batch processing, etc.',
             style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
           ),
+          Text(
+            'Level 1 subsystems A and B are refined in level 3.',
+            style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
+          ),
         ],
       ),
       rightBuilder: (context) => Center(

@@ -35,7 +35,11 @@ class Arc42BuildingBlockViewLevel3Slide extends FlutterDeckSlideWidget {
             style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
           ),
           Text(
-            'Example: Internal implementation of lakos',
+            'Example: Internal implementation of Lakos.',
+            style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
+          ),
+          Text(
+            'Lakos is generator, which creates static structure descriptions from import definitions.',
             style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
           ),
           Text(
