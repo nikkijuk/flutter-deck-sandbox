@@ -34,6 +34,14 @@ class Arc42BuildingBlockViewLevel3Slide extends FlutterDeckSlideWidget {
             'AI and spec driven development might require defining level 3 to limit architecture drift.',
             style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
           ),
+          Text(
+            'Example: Internal implementation of lakos',
+            style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
+          ),
+          Text(
+            'https://pub.dev/packages/lakos',
+            style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
+          ),
         ],
       ),
       rightBuilder: (context) => Center(

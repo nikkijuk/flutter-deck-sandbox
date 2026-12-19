@@ -57,6 +57,9 @@ Level 3 describes the components interfaces, implementation logic, models and da
 In real world level 3 is hardly ever used, except for risky and complex parts of system. 
 AI and spec driven development might require defining level 3 to limit architecture drift.
 
+Example: Internal implementation of lakos
+https://pub.dev/packages/lakos
+
 ## Why slides as code?
 
 <!-- steps: reveal -->
