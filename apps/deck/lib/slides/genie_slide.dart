@@ -7,7 +7,7 @@ class GenieSlide extends FlutterDeckSlideWidget {
         configuration: const FlutterDeckSlideConfiguration(
           route: '/genie',
           title: 'Genie',
-          header: FlutterDeckHeaderConfiguration(title: 'Genie'),
+          header: FlutterDeckHeaderConfiguration(title: 'Genie & Software Entropy'),
           preloadImages: {'assets/features_futures.png'},
         ),
       );
@@ -24,7 +24,7 @@ class GenieSlide extends FlutterDeckSlideWidget {
             '"It used to take us a hundred people 10 years to get to this absolute zero state where we can\'t make any changes without breaking something else. And now with AI, I can do this in the privacy of my own office, one person, one week and I can make a complete mess."',
             '"The challenge of software development is balancing the investment between the next set of features and the futures which determine what it is that you can implement next. With the genie involved, the whole thing ramps up. The timelines are shorter."',
             '"There\'s a lot of things that you can do that moment between features that are going to add value to the project, because the economic value of a project is the sum of the features that it currently has and the futures, all the options for what it could do next."',
-            '- Kent Beck',
+            '- Kent Beck, Software Engineering in the Age of AI | Prodacity 2026',
           ])
             Text(
               quote,
