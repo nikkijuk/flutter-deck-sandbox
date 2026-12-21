@@ -76,6 +76,7 @@ class DeckApp extends StatelessWidget {
       ),
       slides: const [
         BuildingBetterDecksSlide(),
+        GenieSlide(),
         Arc42BuildingBlockViewLevels03Slide(),
         Arc42BuildingBlockViewLevel0Slide(),
         Arc42BuildingBlockViewLevel1Slide(),

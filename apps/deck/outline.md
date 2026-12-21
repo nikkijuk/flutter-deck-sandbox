@@ -6,6 +6,22 @@ title: Building Better Decks
 
 Slides as code, with flutter_deck
 
+## Genie
+
+<!-- slide: split -->
+
+![features and futures](assets/features_futures.png)
+
+"The kinds of things that you do as a programmer to make sure that a program works by construction or that a certain class of bugs is simply not possible, genie doesn't have those tricks. So things that you used to be able to infer, trustworthiness that you used to be able to infer, you simply can't assume that that's true anymore."
+
+"It used to take us a hundred people 10 years to get to this absolute zero state where we can't make any changes without breaking something else. And now with AI, I can do this in the privacy of my own office, one person, one week and I can make a complete mess."
+
+"the challenge of software development is balancing the investment between the next set of features and the futures which determine what it is that you can implement next. With the genie involved, the whole thing ramps up. The timelines are shorter."
+
+"There's a lot of things that you can do that moment between features that are going to add value to the project, because the economic value of a project is the sum of the features that it currently has and the futures, all the options for what it could do next."
+
+- Kent Beck
+
 ## Arc42: Building block view: Levels 0-3
 
 <!-- slide: split -->
