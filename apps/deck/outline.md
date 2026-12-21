@@ -22,6 +22,26 @@ Slides as code, with flutter_deck
 
 - Kent Beck
 
+## Arc42 overview
+
+<!-- slide: split -->
+
+![Arc42 overview](assets/arc42_overview.png)
+
+arc42 section	How AI can use it
+1. Introduction and Goals	Understand business goals, quality goals and constraints
+2. Architecture Constraints	Respect technology choices and organizational restrictions
+3. Context and Scope	Understand system boundaries and external dependencies
+4. Solution Strategy	Follow fundamental architectural decisions
+5. Building Block View	Generate code according to modules and responsibilities
+6. Runtime View	Implement interactions and workflows
+7. Deployment View	Generate infrastructure and deployment configurations
+8. Crosscutting Concepts	Apply authentication, logging, error handling and other conventions
+9. Architecture Decisions	Respect architectural decisions and their rationale
+10. Quality Requirements	Generate appropriate quality-related tests
+11. Risks and Technical Debt	Recognize limitations and avoid known problems
+12. Glossary	Use consistent domain terminology
+
 ## Arc42: Building block view: Levels 0-3
 
 <!-- slide: split -->
