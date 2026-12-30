@@ -35,11 +35,11 @@ repository_root/
 └─ packages/
    └─ features/
       └─ authentication/
-        ├─ pubspec.yaml
-        └─ lib/
-           ├─ src/
-           │  └─ implementation.dart
-           └─ authentication.dart
+          ├─ pubspec.yaml
+          └─ lib/
+             ├─ src/
+             │  └─ implementation.dart
+             └─ authentication.dart
 ''';
 
 
@@ -83,7 +83,7 @@ List<FlutterDeckSlideWidget> directoriesSlides() => [
       left: [DirectoryTree(modulith_dirs)],
       right: [
         Text(
-          'Independent Dart packages (modules) have `pubspec.yaml` and a public API. Modules become explicit architectural boundaries rather than just directories used to organize code. Agents are fenced.',
+          'Independent Dart packages (modules) are separated from app (shell). Package (module) is explicit architectural boundary rather than just directory used to organize code. Agents are fenced.',
           style: Styles.body,
         ),
       ],
@@ -98,71 +98,9 @@ List<FlutterDeckSlideWidget> directoriesSlides() => [
       left: [DirectoryTree(example_module_dirs)],
       right: [
         Text(
-          'Authentication directory is architectural boundary. authentication.dart is public interface. `lib/src` contains private implementation. `pubspec.yaml` defines dependencies',
+          'Authentication is a module for user identification. authentication.dart is public API. `lib/src` contains private implementation classes. `pubspec.yaml` defines dependencies',
           style: Styles.body,
         ),
-      ],
-    ),
-  ),
-  contentSlide(
-    route: '/melos-bootstrap',
-    title: '4. Bootstrap',
-    notes: '''
-LIVE-DEMO möglich: cd demo/melos_workspace, dann "dart run melos bootstrap".
-Danach in core die Begrüßung ändern und "dart run apps/demo_app/bin/demo_app.dart" starten: Die Änderung ist sofort sichtbar.''',
-    builder: (context, step) => const TwoColumns(
-      left: [
-        Terminal([
-          r'$ melos bootstrap',
-          '',
-          'Running "dart pub get" in workspace...',
-          '  > SUCCESS',
-          '',
-          'Generating IntelliJ IDE files...',
-          '  > SUCCESS',
-          '',
-          ' -> 3 packages bootstrapped',
-        ]),
-      ],
-      right: [
-        Bullets([
-          'Installiert alle Abhängigkeiten',
-          'Gleicht gemeinsame Versionen ab, falls konfiguriert',
-          'Führt eigene Hooks aus, z. B. Codegenerierung',
-        ]),
-        Aside(
-          'Kurzform: melos bs. Zum reinen Verlinken reicht seit Pub Workspaces auch pub get.',
-        ),
-      ],
-    ),
-  ),
-  contentSlide(
-    route: '/melos-filter',
-    title: 'Filter sparen Zeit in der CI',
-    notes: '''
-Der spannendste Filter ist --diff zusammen mit --include-dependents: nur geänderte Packages und alles, was davon abhängt.
-Die Filter funktionieren auch bei bootstrap, exec und list.''',
-    builder: (context, step) => const TwoColumns(
-      left: [
-        Terminal([
-          '# Wer nutzt core?',
-          r'$ melos list --depends-on=core',
-          'api_client',
-          'demo_app',
-          '',
-          '# Nur prüfen, was der Branch betrifft',
-          r'$ melos analyze \',
-          r'    --diff=origin/main...HEAD \',
-          r'    --include-dependents',
-        ]),
-      ],
-      right: [
-        Bullets([
-          '--scope und --ignore nach Name',
-          '--flutter und --no-flutter nach SDK',
-          '--diff nach Git-Änderungen',
-        ]),
-        Aside('melos list --graph gibt den Abhängigkeitsgraphen als JSON aus.'),
       ],
     ),
   ),

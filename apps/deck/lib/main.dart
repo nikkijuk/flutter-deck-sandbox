@@ -1,4 +1,5 @@
 import 'package:deck/palette.dart';
+import 'package:deck/slides/code_review_slide.dart';
 import 'package:deck/slides/dart_modules_slide.dart';
 import 'package:deck/slides/directories_slides.dart';
 import 'package:flutter/services.dart';
@@ -94,8 +95,9 @@ class DeckApp extends StatelessWidget {
         socialHandle: '',
       ),
       slides: [
-        const BuildingBetterDecksSlide(),
-        const GenieSlide(),
+        const TitlieSlide(),
+        const SoftwareEntropySlide(),
+        const CodeReviewSlide(),
         ...directoriesSlides(),
         ...dartModulesSlides(),
         const Arc42BuildingBlockViewLevels03Slide(),

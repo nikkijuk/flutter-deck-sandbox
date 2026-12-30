@@ -42,7 +42,7 @@ abstract final class Styles {
   static const directory = TextStyle(
     fontFamily: 'JetBrainsMono',
     fontSize: 30,
-    height: 1.45,
+    height: 1.2,
     color: Palette.text, // Ohne Ligaturen, damit -- und -> lesbar bleiben.
     fontFeatures: [FontFeature.disable('calt')],
   );

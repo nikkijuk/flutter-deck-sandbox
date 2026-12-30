@@ -173,22 +173,55 @@ class CodePanel extends StatelessWidget {
   }
 }
 
+class DirectoryPanel extends StatelessWidget {
+  const DirectoryPanel({required this.child, this.label, super.key});
+
+  final String? label;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: Palette.panel,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: Palette.border, width: 2),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(28),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (label case final label?) ...[
+              Text(
+                label,
+                style: Styles.directory.copyWith(fontSize: 26, color: Palette.muted),
+              ),
+              const SizedBox(height: 14),
+            ],
+            child,
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+
 /// Codeblock mit Syntax-Highlighting; [highlight] sind 0-basierte Zeilen.
 class DirectoryTree extends StatelessWidget {
   const DirectoryTree(
     this.code, {
     this.highlight = const [],
-    this.language = 'yaml',
     super.key,
   });
 
   final String code;
-  final String language;
   final List<int> highlight;
 
   @override
   Widget build(BuildContext context) {
-    return Panel(
+    return DirectoryPanel(
       child: FlutterDeckCodeHighlightTheme(
         data: const FlutterDeckCodeHighlightThemeData(
           backgroundColor: Colors.transparent,
@@ -196,7 +229,6 @@ class DirectoryTree extends StatelessWidget {
         ),
         child: FlutterDeckCodeHighlight(
           code: code,
-          language: language,
           highlightedLines: highlight,
         ),
       ),
