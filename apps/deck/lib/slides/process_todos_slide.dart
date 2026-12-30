@@ -5,16 +5,17 @@ List<FlutterDeckSlideWidget> processTodoSlides() => [
   contentSlide(
     route: '/process-todos',
     title: 'Process todos',
-    steps: 2,
+    steps: 6,
     notes: '''
 
     ''',
     builder: (context, step) => Bullets(visible: step, const [
-      'define arc42 conventions',
-      'define specification format'
       'define desired app architecture',
-      'select and create skills'
-
-])
-)
+      'define arc42 conventions',
+      'define specification format',
+      'select and create skills, tools and mcp servers',
+      'set up linters, automation and evaluations',
+      'make sure process is continuously refined',
+    ]),
+  ),
 ];
