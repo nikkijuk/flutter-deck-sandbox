@@ -30,6 +30,19 @@ repository_root/
    └─ design_system/
 ''';
 
+const example_module_dirs = '''
+repository_root/
+└─ packages/
+   └─ features/
+      └─ authentication/
+        ├─ pubspec.yaml
+        └─ lib/
+           ├─ src/
+           │  └─ implementation.dart
+           └─ authentication.dart
+''';
+
+
 List<FlutterDeckSlideWidget> directoriesSlides() => [
   contentSlide(
     route: '/modulith-definition',
@@ -71,6 +84,21 @@ List<FlutterDeckSlideWidget> directoriesSlides() => [
       right: [
         Text(
           'Independent Dart packages (modules) have `pubspec.yaml` and a public API. Modules become explicit architectural boundaries rather than just directories used to organize code. Agents are fenced.',
+          style: Styles.body,
+        ),
+      ],
+    ),
+  ),
+  contentSlide(
+    route: '/example_module',
+    title: 'Example: Authentication module',
+    notes: '''
+    ''',
+    builder: (context, step) => const TwoColumns(
+      left: [DirectoryTree(example_module_dirs)],
+      right: [
+        Text(
+          'Authentication directory is architectural boundary. authentication.dart is public interface. `lib/src` contains private implementation. `pubspec.yaml` defines dependencies',
           style: Styles.body,
         ),
       ],
