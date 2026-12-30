@@ -1,17 +1,39 @@
+import 'package:deck/palette.dart';
+import 'package:deck/slides/dart_modules_slide.dart';
+import 'package:deck/slides/directories_slides.dart';
 import 'package:flutter/services.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_deck/flutter_deck.dart';
+import 'package:flutter_deck_client/flutter_deck_client.dart';
+import 'package:flutter_deck_web_client/flutter_deck_web_client.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'slides/slides.dart';
 
-void main() => runApp(const DeckApp());
+void main() => runApp(DeckApp(client: FlutterDeckWebClient()));
 
 class DeckApp extends StatelessWidget {
-  const DeckApp({super.key});
+  const DeckApp({this.client, super.key});
+
+  /// Synchronisiert die Präsentation mit der Presenter View.
+  final FlutterDeckClient? client;
 
   @override
   Widget build(BuildContext context) {
+    final theme = FlutterDeckThemeData.fromTheme(
+      ThemeData(
+        fontFamily: 'Inter',
+        scaffoldBackgroundColor: Palette.background,
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Palette.accent,
+          brightness: Brightness.dark,
+        ).copyWith(surface: Palette.background, onSurface: Palette.text),
+      ),
+    );
+
     return FlutterDeckApp(
+      themeMode: ThemeMode.dark,
+      darkTheme: theme,
+      lightTheme: theme,
       configuration: FlutterDeckConfiguration(
         background: const FlutterDeckBackgroundConfiguration(
           light: FlutterDeckBackground.solid(Color(0xFFB5FFFC)),
@@ -65,28 +87,27 @@ class DeckApp extends StatelessWidget {
         ),
         transition: const FlutterDeckTransition.fade(),
       ),
-      lightTheme: FlutterDeckThemeData.light(),
-      darkTheme: FlutterDeckThemeData.dark(),
-      themeMode: ThemeMode.system,
       speakerInfo: const FlutterDeckSpeakerInfo(
         name: 'Niklas & Jukka',
         description: 'Flutter enthusiasts',
         imagePath: 'assets/generalist_programmer.png',
         socialHandle: '',
       ),
-      slides: const [
-        BuildingBetterDecksSlide(),
-        GenieSlide(),
-        Arc42BuildingBlockViewLevels03Slide(),
-        Arc42BuildingBlockViewLevel0Slide(),
-        Arc42BuildingBlockViewLevel1Slide(),
-        Arc42BuildingBlockViewLevel2Slide(),
-        Arc42BuildingBlockViewLevel3Slide(),
-        WhySlidesAsCodeSlide(),
-        Slide100(),
-        InTheirWordsSlide(),
-        ShowMeTheCodeSlide(),
-        ThanksSlide(),
+      slides: [
+        const BuildingBetterDecksSlide(),
+        const GenieSlide(),
+        ...dartModulesSlides(),
+        ...directoriesSlides(),
+        const Arc42BuildingBlockViewLevels03Slide(),
+        const Arc42BuildingBlockViewLevel0Slide(),
+        const Arc42BuildingBlockViewLevel1Slide(),
+        const Arc42BuildingBlockViewLevel2Slide(),
+        const Arc42BuildingBlockViewLevel3Slide(),
+        const WhySlidesAsCodeSlide(),
+        const Slide100(),
+        const InTheirWordsSlide(),
+        const ShowMeTheCodeSlide(),
+        const ThanksSlide(),
       ],
     );
   }
