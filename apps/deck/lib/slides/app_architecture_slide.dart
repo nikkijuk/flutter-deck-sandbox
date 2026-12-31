@@ -41,9 +41,8 @@ class AppArchitectureSlide extends FlutterDeckSlideWidget {
             semanticLabel: 'features and futures',
           ),
           for (final quote in const [
-            'LLMs consistently perform better in healthy code.',
-            'Unhealthy code triggered a higher rate of AI-introduced defects across the board.',
-            'Average CodeHealth is at 5.15 in the Industrial & Technology sector.',
+            'The recommended way to architect a Flutter app.',
+            'Every feature in an application will contain one view to describe the UI and one view model to handle logic, one or more repositories as the sources of truth for your application data, and zero or more services that interact with external APIs, like client servers and platform plugins.',
           ])
             Text(
               quote,
