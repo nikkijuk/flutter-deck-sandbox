@@ -1,6 +1,7 @@
 import 'package:deck/palette.dart';
 import 'package:deck/slides/code_review_slide.dart';
 import 'package:deck/slides/dart_modules_slide.dart';
+import 'package:deck/slides/dart_tests_slide.dart';
 import 'package:deck/slides/directories_slides.dart';
 import 'package:deck/slides/process_todos_slide.dart';
 import 'package:deck/slides/software_architecture_slide.dart';
@@ -106,6 +107,7 @@ class DeckApp extends StatelessWidget {
         ...processTodoSlides(),
         ...directoriesSlides(),
         ...dartModulesSlides(),
+        ...dartTestsSlides(),
         const Arc42BuildingBlockViewLevels03Slide(),
         const Arc42BuildingBlockViewLevel0Slide(),
         const Arc42BuildingBlockViewLevel1Slide(),
