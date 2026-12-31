@@ -8,7 +8,7 @@ class SoftwareArchitectureSlide extends FlutterDeckSlideWidget {
           route: '/architecture',
           title: 'Architecture',
           header: FlutterDeckHeaderConfiguration(title: 'Genie & Architecture'),
-          preloadImages: {'assets/arc42_llm.png'},
+          preloadImages: {'assets/agent_context_solution.png'},
         ),
       );
 
@@ -21,10 +21,10 @@ class SoftwareArchitectureSlide extends FlutterDeckSlideWidget {
         spacing: 16,
         children: [
           for (final quote in const [
-          '"Wenn ich praktisch mein arc42 auch direkt, also – ist so mein Gedanke – in Zukunft immer als Teil meiner Codebase habe, dann habe ich, egal in welcher Umgebung ich bin, einen Coding Agent, der als Kontext nicht nur den Code hat, sondern auch mein arc42."',
-          //'Und dann kann ich dem ganz andere Dinge sagen. Ja, dann muss ich dem nicht mehr alles lang und breit erklären. Ich sag: „Hier ist ein ADR, da ist ein Konzept, das haben wir übrigens da schon so umgesetzt."',
-          '"Und jetzt – da verlassen wir bei arc42 halt schnell den Template-Gedanken und kommen eher zum Prozess oder Vorgehen."',
-          '- Gernot Starke | Arc42 meets LLMs: Ein Blick in die Zukunft',
+            '"Wenn ich praktisch mein arc42 auch direkt, also – ist so mein Gedanke – in Zukunft immer als Teil meiner Codebase habe, dann habe ich, egal in welcher Umgebung ich bin, einen Coding Agent, der als Kontext nicht nur den Code hat, sondern auch mein arc42."',
+            //'Und dann kann ich dem ganz andere Dinge sagen. Ja, dann muss ich dem nicht mehr alles lang und breit erklären. Ich sag: „Hier ist ein ADR, da ist ein Konzept, das haben wir übrigens da schon so umgesetzt."',
+            '"Und jetzt – da verlassen wir bei arc42 halt schnell den Template-Gedanken und kommen eher zum Prozess oder Vorgehen."',
+            '- Gernot Starke | Arc42 meets LLMs: Ein Blick in die Zukunft',
           ])
             Text(
               quote,
@@ -36,23 +36,24 @@ class SoftwareArchitectureSlide extends FlutterDeckSlideWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.start,
         spacing: 16,
-        children: [ Image.asset(
-          'assets/arc42_llm.png',
-          semanticLabel: 'features and futures',
-        ),
-          for (final quote in const [
-            'Stop architecture drift! ',
-          ])
+        children: [
+          Image.asset(
+            'assets/agent_context_solution.png',
+            semanticLabel: 'features and futures',
+          ),
+          /*
+          for (final quote in const ['Stop architecture drift! '])
             Text(
               quote,
               style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
             ),
+            */
           /*
           Image.asset(
             'assets/laws_evolution.png',
             semanticLabel: 'laws of software evolution',
           )*/
-        ]
+        ],
       ),
     );
   }

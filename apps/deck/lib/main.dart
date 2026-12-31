@@ -4,6 +4,7 @@ import 'package:deck/slides/dart_modules_slide.dart';
 import 'package:deck/slides/directories_slides.dart';
 import 'package:deck/slides/process_todos_slide.dart';
 import 'package:deck/slides/software_architecture_slide.dart';
+import 'package:deck/slides/token_cost_slide.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_deck/flutter_deck.dart';
 import 'package:flutter_deck_client/flutter_deck_client.dart';
@@ -97,9 +98,10 @@ class DeckApp extends StatelessWidget {
         socialHandle: '',
       ),
       slides: [
-        const TitlieSlide(),
+        const TitleSlide(),
         const SoftwareEntropySlide(),
         const CodeReviewSlide(),
+        const TokenCostSlide(),
         const SoftwareArchitectureSlide(),
         ...processTodoSlides(),
         ...directoriesSlides(),

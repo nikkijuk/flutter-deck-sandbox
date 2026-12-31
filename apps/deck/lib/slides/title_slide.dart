@@ -1,8 +1,8 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_deck/flutter_deck.dart';
 
-class TitlieSlide extends FlutterDeckSlideWidget {
-  const TitlieSlide()
+class TitleSlide extends FlutterDeckSlideWidget {
+  const TitleSlide()
     : super(
         configuration: const FlutterDeckSlideConfiguration(
           route: '/architecturally-guided-sdd',
