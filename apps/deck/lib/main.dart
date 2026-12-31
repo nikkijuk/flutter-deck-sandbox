@@ -1,4 +1,5 @@
 import 'package:deck/palette.dart';
+import 'package:deck/slides/app_architecture_slide.dart';
 import 'package:deck/slides/code_health_slide.dart';
 import 'package:deck/slides/code_review_slide.dart';
 import 'package:deck/slides/dart_lints_slide.dart';
@@ -108,6 +109,7 @@ class DeckApp extends StatelessWidget {
         const TokenCostSlide(),
         const SoftwareArchitectureSlide(),
         ...processTodoSlides(),
+        const AppArchitectureSlide(),
         ...directoriesSlides(),
         ...dartModulesSlides(),
         ...dartTestsSlides(),
