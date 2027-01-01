@@ -25,6 +25,9 @@ class SoftwareArchitectureSlide extends FlutterDeckSlideWidget {
             //'Und dann kann ich dem ganz andere Dinge sagen. Ja, dann muss ich dem nicht mehr alles lang und breit erklären. Ich sag: „Hier ist ein ADR, da ist ein Konzept, das haben wir übrigens da schon so umgesetzt."',
             '"Und jetzt – da verlassen wir bei arc42 halt schnell den Template-Gedanken und kommen eher zum Prozess oder Vorgehen."',
             '- Gernot Starke | Arc42 meets LLMs: Ein Blick in die Zukunft',
+            '',
+            '"What agents need from documentation is what human engineers need: constraints they must not violate, decisions that were already made and why, interfaces they can rely on without reading the implementation. Arc42 already has slots for all of it."',
+            '- Markus Wondrak | From Wiki to Source: How arc42 Becomes the Context Layer for AI Agents.',
           ])
             Text(
               quote,
@@ -41,18 +44,6 @@ class SoftwareArchitectureSlide extends FlutterDeckSlideWidget {
             'assets/agent_context_solution.png',
             semanticLabel: 'features and futures',
           ),
-          /*
-          for (final quote in const ['Stop architecture drift! '])
-            Text(
-              quote,
-              style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
-            ),
-            */
-          /*
-          Image.asset(
-            'assets/laws_evolution.png',
-            semanticLabel: 'laws of software evolution',
-          )*/
         ],
       ),
     );
