@@ -188,16 +188,19 @@ class DirectoryPanel extends StatelessWidget {
         border: Border.all(color: Palette.border, width: 2),
       ),
       child: Padding(
-        padding: const EdgeInsets.all(28),
+        padding: const EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             if (label case final label?) ...[
               Text(
                 label,
-                style: Styles.directory.copyWith(fontSize: 26, color: Palette.muted),
+                style: Styles.directory.copyWith(
+                  fontSize: 22,
+                  color: Palette.muted,
+                ),
               ),
-              const SizedBox(height: 14),
+              const SizedBox(height: 10),
             ],
             child,
           ],
@@ -207,14 +210,9 @@ class DirectoryPanel extends StatelessWidget {
   }
 }
 
-
 /// Codeblock mit Syntax-Highlighting; [highlight] sind 0-basierte Zeilen.
 class DirectoryTree extends StatelessWidget {
-  const DirectoryTree(
-    this.code, {
-    this.highlight = const [],
-    super.key,
-  });
+  const DirectoryTree(this.code, {this.highlight = const [], super.key});
 
   final String code;
   final List<int> highlight;

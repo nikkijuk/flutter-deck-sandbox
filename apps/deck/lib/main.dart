@@ -8,6 +8,7 @@ import 'package:deck/slides/dart_modules_slide.dart';
 import 'package:deck/slides/dart_tests_slide.dart';
 import 'package:deck/slides/modulith_slides.dart';
 import 'package:deck/slides/monolith_slides.dart';
+import 'package:deck/slides/openspec_slides.dart';
 import 'package:deck/slides/process_todos_slide.dart';
 import 'package:deck/slides/software_architecture_slide.dart';
 import 'package:deck/slides/token_cost_slide.dart';
@@ -118,6 +119,7 @@ class DeckApp extends StatelessWidget {
         ...codeChecksSlides(),
         ...dartTestsSlides(),
         ...dartLintsSlides(),
+        ...openspecSlides(),
         const Arc42BuildingBlockViewLevels03Slide(),
         const Arc42BuildingBlockViewLevel0Slide(),
         const Arc42BuildingBlockViewLevel1Slide(),
