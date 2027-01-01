@@ -68,6 +68,20 @@ class _ModularityTable extends StatelessWidget {
 
 List<FlutterDeckSlideWidget> dartModulesSlides() => [
   contentSlide(
+    route: '/modularity-options',
+    title: 'Convention vs. compiler enforcement',
+    steps: 4,
+    notes: '''
+    ''',
+    builder: (context, step) => Bullets(visible: step, const [
+      'Plain folders rely on developer discipline to keep features separate.',
+      'Local packages use separate pubspec.yaml files and lib/src/ visibility rules to physically prevent cross-feature imports.',
+      'You pay an upfront "architecture tax" for local packages, but you get compile-time enforcement of boundaries.',
+      'Modules require workspace tooling (like Dart Pub Workspaces or Melos) to run pub get, analyze, and build_runner across all packages cleanly.',
+      //'Sharing data between features requires a shared domain/core package or dependency injection in the app shell.',
+    ]),
+  ),
+  contentSlide(
     route: '/dart-modularity-comparison',
     title: 'Modularity comparison',
     steps: 11,
@@ -80,5 +94,4 @@ List<FlutterDeckSlideWidget> dartModulesSlides() => [
       },
     ),
   ),
-
 ];
