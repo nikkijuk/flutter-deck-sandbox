@@ -1,5 +1,6 @@
 import 'package:deck/palette.dart';
 import 'package:deck/slides/app_architecture_slide.dart';
+import 'package:deck/slides/arc42_directory_slides.dart';
 import 'package:deck/slides/code_checks_slides.dart';
 import 'package:deck/slides/code_health_slide.dart';
 import 'package:deck/slides/code_review_slide.dart';
@@ -120,6 +121,7 @@ class DeckApp extends StatelessWidget {
         ...dartTestsSlides(),
         ...dartLintsSlides(),
         ...openspecSlides(),
+        ...arc42Slides(),
         const Arc42BuildingBlockViewLevels03Slide(),
         const Arc42BuildingBlockViewLevel0Slide(),
         const Arc42BuildingBlockViewLevel1Slide(),
