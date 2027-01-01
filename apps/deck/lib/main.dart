@@ -1,11 +1,13 @@
 import 'package:deck/palette.dart';
 import 'package:deck/slides/app_architecture_slide.dart';
+import 'package:deck/slides/code_checks_slides.dart';
 import 'package:deck/slides/code_health_slide.dart';
 import 'package:deck/slides/code_review_slide.dart';
 import 'package:deck/slides/dart_lints_slide.dart';
 import 'package:deck/slides/dart_modules_slide.dart';
 import 'package:deck/slides/dart_tests_slide.dart';
-import 'package:deck/slides/directories_slides.dart';
+import 'package:deck/slides/modulith_slides.dart';
+import 'package:deck/slides/monolith_slides.dart';
 import 'package:deck/slides/process_todos_slide.dart';
 import 'package:deck/slides/software_architecture_slide.dart';
 import 'package:deck/slides/token_cost_slide.dart';
@@ -110,8 +112,10 @@ class DeckApp extends StatelessWidget {
         const SoftwareArchitectureSlide(),
         ...processTodoSlides(),
         const AppArchitectureSlide(),
-        ...directoriesSlides(),
+        ...monolithSlides(),
+        ...modulithSlides(),
         ...dartModulesSlides(),
+        ...codeChecksSlides(),
         ...dartTestsSlides(),
         ...dartLintsSlides(),
         const Arc42BuildingBlockViewLevels03Slide(),

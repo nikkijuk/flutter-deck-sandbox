@@ -48,11 +48,6 @@ class AppArchitectureSlide extends FlutterDeckSlideWidget {
               quote,
               style: FlutterDeckTheme.of(context).textTheme.bodyMedium,
             ),
-          /*
-          Image.asset(
-            'assets/laws_evolution.png',
-            semanticLabel: 'laws of software evolution',
-          )*/
         ],
       ),
     );
