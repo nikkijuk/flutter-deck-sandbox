@@ -1,6 +1,7 @@
 import 'package:deck/palette.dart';
 import 'package:deck/slides/app_architecture_slide.dart';
 import 'package:deck/slides/arc42_directory_slides.dart';
+import 'package:deck/slides/arc42_sdd_code_sync.dart';
 import 'package:deck/slides/code_checks_slides.dart';
 import 'package:deck/slides/code_health_slide.dart';
 import 'package:deck/slides/code_review_slide.dart';
@@ -112,6 +113,7 @@ class DeckApp extends StatelessWidget {
         const CodeHealthSlide(),
         const TokenCostSlide(),
         const SoftwareArchitectureSlide(),
+        const Arc42SddCodeSlide(),
         ...processTodoSlides(),
         const AppArchitectureSlide(),
         ...monolithSlides(),
